@@ -31,11 +31,12 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 main.cpp -o warehousebot
 
 ## Visual walkthrough
 
-The browser companion shows the warehouse map, robot, active route, stack frames, and live counters. Its step and run controls make each push and backtrack visible. The native C++ implementation remains in `main.cpp`; the standalone page mirrors the same frame-based DFS so it can run in any modern browser without extra libraries.
+The browser companion in `public/` shows the warehouse map, robot, active route, stack frames, and live counters. Its step and run controls make each push and backtrack visible. The native C++ implementation remains in `main.cpp`; the standalone page mirrors the same frame-based DFS so it can run in any modern browser without extra libraries.
 
-Start a local web server from this project folder:
+Start a local web server from the `public` folder:
 
 ```sh
+cd public
 python3 -m http.server 8000
 ```
 
