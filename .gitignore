@@ -1,3 +1,4 @@
 /warehousebot
 *.o
 /build/
+.vercel
